@@ -27,17 +27,10 @@ pipeline {
     always {
         archiveArtifacts artifacts: 'selenium-java/target/surefire-reports/**/*'
 
-        publishTestNGResults(
-            testResultsPattern: 'selenium-java/target/surefire-reports/testng-results.xml'
-        )
-    }
-
-    success {
-        echo 'Build Successful'
-    }
-
-    failure {
-        echo 'Build Failed'
+        step([
+            $class: 'Publisher',
+            reportFilenamePattern: 'selenium-java/target/surefire-reports/testng-results.xml'
+        ])
     }
 }
 }
