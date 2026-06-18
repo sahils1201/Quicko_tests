@@ -24,16 +24,20 @@ pipeline {
     }
 
     post {
-        always {
-            archiveArtifacts artifacts: 'selenium-java/target/surefire-reports/**/*'
-        }
+    always {
+        archiveArtifacts artifacts: 'selenium-java/target/surefire-reports/**/*'
 
-        success {
-            echo 'Build Successful'
-        }
-
-        failure {
-            echo 'Build Failed'
-        }
+        publishTestNGResults(
+            testResultsPattern: 'selenium-java/target/surefire-reports/testng-results.xml'
+        )
     }
+
+    success {
+        echo 'Build Successful'
+    }
+
+    failure {
+        echo 'Build Failed'
+    }
+}
 }
