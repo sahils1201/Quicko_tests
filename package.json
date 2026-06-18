@@ -1,0 +1,11 @@
+{
+  "name": "quicko-cypress",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^14.4.1"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+cypress/videos/
+cypress/screenshots/
+cypress.env.json
+.env
+backend/.env
+frontend/.env

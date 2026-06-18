@@ -1,0 +1,14 @@
+{
+  "name": "quicko-selenium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "mocha tests/**/*.test.js --timeout 60000"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.27.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.8.2"
+  }
+}

@@ -1,0 +1,5 @@
+com/quicko/pages/LoginPage.class
+com/quicko/tests/QuickoTest.class
+com/quicko/pages/RegisterPage.class
+com/quicko/pages/HomePage.class
+com/quicko/base/BaseTest.class
